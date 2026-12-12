@@ -5,10 +5,9 @@
 ## 🛠 Технологический стек
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-2C63AC?style=flat-square&logo=polars&logoColor=white)
+![Java](https://img.shields.io/badge/Java-BA4A00?style=flat-square&logo=openjdk&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![LightGBM](https://img.shields.io/badge/LightGBM-287D63?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## 📌 Избранный проект
@@ -22,3 +21,13 @@
 - **Воспроизводимость.** Опубликованы код, веса финального ранкера и предикты. Повторный запуск воспроизводит отправленный на Stepik `answer.csv` с тем же SHA‑256.
 
 [Код и описание решения →](https://github.com/Vasiliy1010/avito-i2i-recsys#readme)
+
+## Другие проекты
+
+### [First Lab · Парсер на Java](https://github.com/Vasiliy1010/Repository_for_first_lab)
+
+Учебное приложение импортирует записи о миссиях из JSON, XML, YAML и TXT. Фабрика выбирает парсер по расширению файла, а веб-интерфейс позволяет просматривать записи и формировать отчёты. Стек — Java, Spring Boot, Jackson, PostgreSQL.
+
+### [Alfa · Помощник для предпринимателей](https://github.com/Vasiliy1010/Repository_for_Alfa_Bank)
+
+Хакатонный веб-прототип для Альфа-Банка. Интерфейс демонстрирует экспресс-аудит бизнеса, прогноз кассовых разрывов, аналитику посещаемости и сценарий распределения платежей. Стек — Java, Spring Boot, HTML, CSS и JavaScript.
